@@ -6,8 +6,8 @@
  *
  ***************************************************************************************************
  * \copyright
- * Copyright 2018-2021 Cypress Semiconductor Corporation (an Infineon company) or
- * an affiliate of Cypress Semiconductor Corporation
+ * (c) 2018-2026, Infineon Technologies AG or an affiliate of
+ * Infineon Technologies AG.
  *
  * SPDX-License-Identifier: Apache-2.0
  *
@@ -33,6 +33,8 @@
 extern "C" {
 #endif
 
+#if !defined(CY_DISABLE_WARM_BOOT)
+
 /**
  * \addtogroup group_bsp_dsram_functions Functions
  * \{
@@ -57,6 +59,8 @@ cy_rslt_t cybsp_syspm_dsram_init(void);
 extern cy_stc_syspm_warmboot_entrypoint_t syspmBspDeepSleepEntryPoint; ///< DS entry point
 
 /** \} group_bsp_dsram_functions */
+
+#endif /* !defined(CY_DISABLE_WARM_BOOT) */
 
 #ifdef __cplusplus
 }

@@ -7,8 +7,8 @@
 *
 ********************************************************************************
 * \copyright
-* Copyright 2018-2022 Cypress Semiconductor Corporation (an Infineon company) or
-* an affiliate of Cypress Semiconductor Corporation
+* (c) 2018-2026, Infineon Technologies AG or an affiliate of
+* Infineon Technologies AG.
 *
 * SPDX-License-Identifier: Apache-2.0
 *
@@ -92,10 +92,12 @@ cy_rslt_t cybsp_init(void)
     }
 
     #if !defined(CYBSP_SKIP_PM_REGISTRATION)
+    #if !defined(CY_DISABLE_WARM_BOOT)
     if (CY_RSLT_SUCCESS == result)
     {
         result = cybsp_syspm_dsram_init();
     }
+    #endif /* !defined(CY_DISABLE_WARM_BOOT) */
 
     if (CY_RSLT_SUCCESS == result)
     {

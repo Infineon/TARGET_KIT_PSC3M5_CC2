@@ -6,8 +6,8 @@
 #
 ################################################################################
 # \copyright
-# Copyright 2022-2024 Cypress Semiconductor Corporation (an Infineon company) or
-# an affiliate of Cypress Semiconductor Corporation
+# Copyright (c) 2022-2026 Infineon Technologies AG
+# an affiliate of Infineon Technologies AG
 #
 # SPDX-License-Identifier: Apache-2.0
 #
@@ -80,7 +80,7 @@ DEVICE_PSC3M5FDS2AFQ1_FEATURES:=CM33_0_CMSE_PRESENT CM33_0_DSP_PRESENT CM33_0_FP
 DEVICE_PSC3M5FDS2AFQ1_FLASH_KB:=256
 DEVICE_PSC3M5FDS2AFQ1_IPBLOCKS:=M33SYSCPUSS M33SYSCPUSS_V2 MXCM33 MXCM33_V2 MXCORDIC MXCORDIC_V1 MXCRYPTOLITE MXCRYPTOLITE_V1 MXDEBUG600 MXDEBUG600_V1 MXDFT MXDFT_V2 MXDW MXDW_V1 MXEFUSE MXEFUSE_V3 MXFAULT MXFAULT_V1 MXIPC MXIPC_V1 MXPROMC MXPROMC_V2 MXS40FLASHC MXS40FLASHC_V1 MXS40LPCOMP MXS40LPCOMP_V2 MXS40MCPASS MXS40MCPASS_V1 MXS40SIOSS MXS40SIOSS_V1 MXS40SSRSS MXS40SSRSS_V1 MXS40TCPWM MXS40TCPWM_V1 MXSCB MXSCB_V4 MXSPERI MXSPERI_V2 MXSRAMC MXSRAMC_V2 MXTTCANFD MXTTCANFD_V3
 DEVICE_PSC3M5FDS2AFQ1_SRAM_KB:=64
-DEVICE_TOOL_IDS:=bsp-assistant device-configurator dfuh-tool library-manager motor-suite-gui power-conversion-configurator project-creator smartio-configurator
+DEVICE_TOOL_IDS:=bsp-assistant device-configurator dfuh-tool library-manager motor-suite-gui power-conversion-configurator power-suite-gui project-creator smartio-configurator
 RECIPE_DIR:=$(SEARCH_recipe-make-cat1b)
 
 DEVICE_PSC3M5FDS2AFQ1_FEATURES+=CM33_0_DSP_PRESENT CM33_0_FPU_PRESENT

@@ -1,5 +1,6 @@
 ### KIT_PSC3M5_CC2 BSP
-PSOC™ Control C3M5 Motor Control Card - This board has the PSOC™ Control C3M5 device with debugger and 100 pin HD connector.     Equipped with an Arm® Cortex®-M33 based PSOC™ Control microcontroller from Infineon Technologies AG,     the PSoC™ Control C3M5 Motor Control Card is designed to use with different power boards to demonstrate the capabilities of     Infineon's PSOC™ Control C3M5 Microcontroller for motor control applications.     
+
+### PSOC™ Control C3M5 Motor Control Card - This board has the PSOC™ Control C3M5 device with debugger and 100 pin HD connector.     Equipped with an Arm® Cortex®-M33 based PSOC™ Control microcontroller from Infineon Technologies AG,     the PSoC™ Control C3M5 Motor Control Card is designed to use with different power boards to demonstrate the capabilities of     Infineon's PSOC™ Control C3M5 Microcontroller for motor control applications.     
 **Note:**
 Programming this kit requires installing 
 [SEGGER J-Link software](https://www.segger.com/downloads/jlink/#J-LinkSoftwareAndDocumentationPack)
@@ -17,10 +18,14 @@ The KIT_PSC3M5_CC2 library includes the following:
 * API documentation
 
 ### What Changed?
+#### v3.2.0
+* Update BSP template to v1.11.0
+#### v3.1.0
+* Added the BSP for REF_80VDC_3_5_KW_OPE2 
 #### v3.0.1
-* Update BSP template to v1.7.6 
+* Update BSP template to v1.7.6
 #### v3.0.0
-* B1 MPN update from CYW20829B0LKML to CYW20829B1010 and CYW89829B0232 to CYW89829B1232 
+* B1 MPN update from CYW20829B0LKML to CYW20829B1010 and CYW89829B0232 to CYW89829B1232
 #### v2.0.2
 * DSRAM and secure silicon fix release
 #### v2.0.1
@@ -34,7 +39,7 @@ The KIT_PSC3M5_CC2 library includes the following:
 #### v1.0.2
 * Initial production release for CYW20829
 #### v1.0.1
-* MTB 3.0 and pre-production release 
+* MTB 3.0 and pre-production release
 #### v0.5.0
 * Initial pre-production release
 
@@ -45,19 +50,19 @@ This version of the KIT_PSC3M5_CC2 BSP was validated for compatibility with the 
 | :---                                      | :----:  |
 | ModusToolbox™ Software Environment        | 3.5.0   |
 | GCC Compiler                              | 14.2.1  |
-| IAR Compiler                              | 9.40.2  |
-| ARM Compiler                              | 6.16    |
+| IAR Compiler                              | 9.50.2  |
+| ARM Compiler                              | 6.22    |
 
 Minimum required ModusToolbox™ Software Environment: v3.0.0
 
 ### More information
 * [KIT_PSC3M5_CC2 BSP API Reference Manual][api]
 * [KIT_PSC3M5_CC2 Documentation](http://www.infineon.com/KIT_PSC3M5_CC2)
-* [Cypress Semiconductor, an Infineon Technologies Company](http://www.cypress.com)
+* [Infineon Technologies AG](http://www.infineon.com)
 * [Infineon GitHub](https://github.com/infineon)
-* [ModusToolbox™](https://www.cypress.com/products/modustoolbox-software-environment)
+* [ModusToolbox™](https://www.infineon.com/design-resources/development-tools/sdk/modustoolbox-software)
 
 [api]: https://infineon.github.io/TARGET_KIT_PSC3M5_CC2/html/modules.html
 
 ---
-© Cypress Semiconductor Corporation (an Infineon company) or an affiliate of Cypress Semiconductor Corporation, 2019-2025.
+© Infineon Technologies AG or an affiliate of Infineon Technologies AG, 2019-2026.
