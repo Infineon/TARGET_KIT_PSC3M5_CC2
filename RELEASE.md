@@ -18,6 +18,8 @@ The KIT_PSC3M5_CC2 library includes the following:
 * API documentation
 
 ### What Changed?
+#### v3.3.0
+* Update BSP template to v1.12.0
 #### v3.2.0
 * Update BSP template to v1.11.0
 #### v3.1.0
@@ -48,7 +50,7 @@ This version of the KIT_PSC3M5_CC2 BSP was validated for compatibility with the 
 
 | Software and Tools                        | Version |
 | :---                                      | :----:  |
-| ModusToolbox™ Software Environment        | 3.5.0   |
+| ModusToolbox™ Software Environment        | 3.8.0   |
 | GCC Compiler                              | 14.2.1  |
 | IAR Compiler                              | 9.50.2  |
 | ARM Compiler                              | 6.22    |
