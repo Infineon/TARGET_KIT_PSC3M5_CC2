@@ -89,14 +89,13 @@ $(document).ready(function(){initNavTree('index.html',''); initResizable(); });
 <div class="textblock"><p><a class="anchor" id="md_output_bsps_TARGET_KIT_PSC3M5_CC2_README"></a> </p>
 <h1><a class="anchor" id="autotoc_md1"></a>
 Overview</h1>
-<h2><a class="anchor" id="autotoc_md2"></a>
-PSOC™ Control C3M5 Motor Control Card - This board has the PSOC™ Control C3M5 device with debugger and 100 pin HD connector.     Equipped with an Arm® Cortex®-M33 based PSOC™ Control microcontroller from Infineon Technologies AG,     the PSoC™ Control C3M5 Motor Control Card is designed to use with different power boards to demonstrate the capabilities of     Infineon's PSOC™ Control C3M5 Microcontroller for motor control applications.</h2>
-<p><b>Note:</b> Programming this kit requires installing <a href="https://www.segger.com/downloads/jlink/#J-LinkSoftwareAndDocumentationPack">SEGGER J-Link software</a></p>
+<p>PSOC™ Control C3M5 Motor Control Card - This board has the PSOC™ Control C3M5 device with debugger and 100 pin HD connector. Equipped with an Arm® Cortex®-M33 based PSOC™ Control microcontroller from Infineon Technologies AG, the PSoC™ Control C3M5 Motor Control Card is designed to use with different power boards to demonstrate the capabilities of Infineon's PSOC™ Control C3M5 Microcontroller for motor control applications. <br  />
+ <b>Note:</b> Programming this kit requires installing <a href="https://www.segger.com/downloads/jlink/#J-LinkSoftwareAndDocumentationPack">SEGGER J-Link software</a></p>
 <p><img src="board.png" alt="" class="inline"/></p>
 <p>To use code from the BSP, simply include a reference to <code>cybsp.h</code>.</p>
-<h1><a class="anchor" id="autotoc_md3"></a>
+<h1><a class="anchor" id="autotoc_md2"></a>
 Features</h1>
-<h2><a class="anchor" id="autotoc_md4"></a>
+<h2><a class="anchor" id="autotoc_md3"></a>
 Kit Features:</h2>
 <ul>
 <li>PSoC™ Control C3M5 (Arm® Cortex®-M33 based) Microcontroller</li>
@@ -107,7 +106,7 @@ Kit Features:</h2>
 <li>Multiple clock options</li>
 <li>100 pin HD connector</li>
 </ul>
-<h2><a class="anchor" id="autotoc_md5"></a>
+<h2><a class="anchor" id="autotoc_md4"></a>
 Kit Contents:</h2>
 <ul>
 <li>KIT_PSC3M5_CC2 motor control card</li>
@@ -115,7 +114,7 @@ Kit Contents:</h2>
 <li>USB-A to USB-C cable</li>
 <li>Quick start guide</li>
 </ul>
-<h1><a class="anchor" id="autotoc_md6"></a>
+<h1><a class="anchor" id="autotoc_md5"></a>
 BSP Configuration</h1>
 <p>The BSP has a few hooks that allow its behavior to be configured. Some of these items are enabled by default while others must be explicitly enabled. Items enabled by default are specified in the bsp.mk file. The items that are enabled can be changed by creating a custom BSP or by editing the application makefile.</p>
 <p>Components:</p><ul>
@@ -126,7 +125,7 @@ BSP Configuration</h1>
 <li>CY_USING_HAL - This define, enabled by default in some BSPs, specifies that the HAL is intended to be used by the application. This will cause the BSP to include the applicable header file and to initialize the system level drivers. Newer BSPs pull in the v3.x HAL, which enables itself via its own makefile, so CY_USING_HAL is not present.</li>
 <li>CYBSP_CUSTOM_SYSCLK_PM_CALLBACK - This define, disabled by default, causes the BSP to skip registering its default SysClk Power Management callback, if any, and instead to invoke the application-defined function <code>cybsp_register_custom_sysclk_pm_callback</code> to register an application-specific callback.</li>
 </ul>
-<h2><a class="anchor" id="autotoc_md7"></a>
+<h2><a class="anchor" id="autotoc_md6"></a>
 Clock Configuration</h2>
 <table class="markdownTable">
 <tr class="markdownTableHead">
@@ -144,7 +143,7 @@ Clock Configuration</h2>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">CLK_HF4   </td><td class="markdownTableBodyNone">CLK_PATH0   </td><td class="markdownTableBodyNone">100 MHz   </td></tr>
 </table>
-<h2><a class="anchor" id="autotoc_md8"></a>
+<h2><a class="anchor" id="autotoc_md7"></a>
 Power Configuration</h2>
 <ul>
 <li>System Active Power Mode: OD</li>
@@ -152,12 +151,12 @@ Power Configuration</h2>
 <li>VDDA Voltage: 3300 mV</li>
 <li>VDDD Voltage: 3300 mV</li>
 </ul>
-<p>See the <a href="md_bsp_settings.html">BSP Setttings</a> for additional board specific configuration settings.</p>
-<h1><a class="anchor" id="autotoc_md9"></a>
+<p>See the <a href="md_bsp_settings.html">BSP Settings</a> for additional board specific configuration settings.</p>
+<h1><a class="anchor" id="autotoc_md8"></a>
 API Reference Manual</h1>
 <p>The KIT_PSC3M5_CC2 Board Support Package provides a set of APIs to configure, initialize and use the board resources.</p>
 <p>See the <a href="modules.html">BSP API Reference Manual</a> for the complete list of the provided interfaces.</p>
-<h1><a class="anchor" id="autotoc_md10"></a>
+<h1><a class="anchor" id="autotoc_md9"></a>
 More information</h1>
 <ul>
 <li><a href="modules.html">KIT_PSC3M5_CC2 BSP API Reference Manual</a></li>
